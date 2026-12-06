@@ -20,8 +20,16 @@ body {
   margin: 0;
 }
 
-h1, h2 {
+h1, h2, h3 {
   color: var(--ana-renk);
+}
+
+a {
+  color: var(--baglanti-renk);
+}
+
+a:hover {
+  color: var(--vurgu-renk);
 }
 
 .vurgu {
@@ -43,6 +51,11 @@ header {
   gap: 16px;
   padding: 12px 24px;
   background-color: var(--ana-renk);
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
 }
 
 header h1 {
@@ -75,6 +88,26 @@ nav a:hover,
 nav a.aktif {
   background-color: var(--vurgu-renk);
   color: var(--ana-renk);
+}
+
+.kart-kapsayici {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.kart {
+  flex: 1 1 260px;
+  padding: 16px;
+  border: 1px solid var(--kenar);
+  border-top: 4px solid var(--vurgu-renk);
+  border-radius: 8px;
+  background-color: var(--zemin);
+}
+
+.kart h3 {
+  margin-top: 0;
 }
 
 table {
@@ -116,6 +149,10 @@ input, select, textarea {
   font: inherit;
 }
 
+input[type="radio"], input[type="checkbox"] {
+  width: auto;
+}
+
 input:focus, select:focus, textarea:focus {
   outline: 2px solid var(--vurgu-renk);
 }
@@ -133,6 +170,31 @@ button {
 button:hover {
   background-color: var(--ana-renk);
   color: white;
+}
+
+#vki-sonuc,
+#iletisim-sonuc {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--kenar);
+  border-left: 4px solid var(--vurgu-renk);
+  background-color: var(--zemin);
+  border-radius: 6px;
+  max-width: 400px;
+}
+
+#vki-sonuc p,
+#iletisim-sonuc p {
+  margin: 6px 0;
+}
+
+.gizli {
+  display: none;
+}
+
+.hata {
+  border-color: #B42318;
+  background-color: #FDECEC;
 }
 
 footer {
@@ -159,4 +221,24 @@ footer {
     margin: 12px;
     padding: 16px;
   }
+}
+
+body.karanlik {
+  --zemin: #0B1324;
+  --metin: #E5E7EB;
+  --ana-renk: #FCA311;
+  --kenar: #3B4A6B;
+}
+
+body.karanlik main {
+  background-color: #14213D;
+}
+
+body.karanlik header {
+  background-color: #0B1324;
+}
+
+body.karanlik nav a.aktif,
+body.karanlik button {
+  color: #14213D;
 }

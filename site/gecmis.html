@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geçmiş Kayıtlar - Spor ve Sağlık Dünyası</title>
+  <link rel="stylesheet" href="css/stil.css">
+  <script src="js/uygulama.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <img src="img/spor2.jpg" alt="No Pain No Gain" width="400">
+    <h1>Spor ve Sağlık Dünyası</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="dersler.html">VKİ Hesaplama</a></li>
+        <li><a href="gecmis.html" class="aktif">Geçmiş Kayıtlar</a></li>
+        <li><a href="programlar.html">Programlar</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+    <button id="tema">Karanlık</button>
+  </header>
+
+  <main>
+    <section id="gecmis-giris">
+      <h2>Ölçüm Geçmişiniz</h2>
+      <p>VKİ Hesaplama sayfasında yaptığınız ölçümler tarayıcınızda saklanır ve aşağıda listelenir.</p>
+    </section>
+
+    <section id="gecmis-listesi">
+      <p id="kayit-yok-mesaji" class="gizli">Henüz kaydedilmiş bir VKİ ölçümünüz bulunmuyor. Hesaplama yapmak için <a href="dersler.html">VKİ Hesaplama</a> sayfasını kullanabilirsiniz.</p>
+
+      <div class="tablo-kutu" id="gecmis-tablo-kutu">
+        <table>
+          <caption>Kaydedilen VKİ Ölçümleri</caption>
+          <thead>
+            <tr>
+              <th>Tarih</th>
+              <th>Cinsiyet</th>
+              <th>Boy (cm)</th>
+              <th>Kilo (kg)</th>
+              <th>VKİ</th>
+              <th>Durum</th>
+            </tr>
+          </thead>
+          <tbody id="gecmisTabloGovdesi">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Spor ve Sağlık &middot; BLM2537</p>
+  </footer>
+
+</body>
+</html>
