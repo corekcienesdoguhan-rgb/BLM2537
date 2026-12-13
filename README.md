@@ -4,11 +4,11 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 ## 📁 Proje Dosya Yapısı
 - `index.html` — Ana sayfa, semantik HTML5 iskeleti ve yönlendirme kartları
 - `dersler.html` — Vücut Kitle İndeksi (VKİ) hesaplama aracı ve WHO referans tablosu
-- `gecmis.html` — Kullanıcının önceki VKİ ölçümlerini görüntülediği dinamik kayıt sayfası
+- `gecmis.html` — Kullanıcının önceki VKİ ölçümlerini görüntülediği, düzenleyip silebildiği dinamik CRUD paneli
 - `programlar.html` — Yağ yakımı, kas kazanımı ve genel form egzersiz/beslenme planları
 - `iletisim.html` — Doğrulamalı iletişim ve geri bildirim formu
 - `css/stil.css` — CSS değişkenleri (:root), Flexbox yerleşimi, responsive tasarım ve karanlık mod stilleri
-- `js/uygulama.js` — VKİ hesaplama motoru, localStorage veri yönetimi, form doğrulama kontrolleri ve tema değiştirici
+- `js/uygulama.js` — VKİ hesaplama motoru, localStorage CRUD yönetimi (Create, Read, Update, Delete), form doğrulama kontrolleri ve tema değiştirici
 
 ## 📅 Haftalık Geliştirme Günlüğü & Yapılan Çalışmalar
 
@@ -36,7 +36,12 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 - **Yapılanlar:** Kullanıcının ölçüm geçmişini takip edebileceği `gecmis.html` sayfası oluşturuldu ve tüm sayfalardaki `<nav>` menüsü güncellendi. `uygulama.js` içerisinde `JSON.stringify()` ve `JSON.parse()` kullanılarak VKİ ölçüm sonuçlarının tarayıcı hafızasına (`localStorage`) kaydedilmesi (Create) ve `document.createElement("tr")` DOM manipülasyonu ile tabloda dinamik olarak listelenmesi (Read) sağlandı.
 - **Video & Anlatım:** `localStorage` veri okuma/yazma fonksiyonları, benzersiz ID (`Date.now()`) oluşturma mantığı ve geçmiş tablosunun dinamik render süreci kod üzerinden anlatıldı.
 
+### 7. Hafta — Kayıt Güncelleme (Update) ve Silme (Delete) İşlemleri
+- **Yapılanlar:** `gecmis.html` tablosuna **İşlemler** sütunu eklenerek her kayıt satırına **Düzenle** ve **Sil** butonları bağlandı. `uygulama.js` içerisinde `filter()` metodu ve `confirm()` onayı ile çalışan `kayitSil(id)` (Delete) fonksiyonu; `find()` metodu, `prompt()` girdileri ve yeniden VKİ hesaplama mantığıyla çalışan `kayitGuncelle(id)` (Update) fonksiyonu kodlanarak tam kapsamlı CRUD işlevselliği tamamlandı.
+- **Video & Anlatım:** Silme ve güncelleme fonksiyonlarının `id` üzerinden veri eşleştirme mantığı, girdi doğrulama kontrolleri ve canlı CRUD testleri gösterildi.
+
 ## 🎥 Proje Tanıtım ve Kod İnceleme Videoları
 - **3. Hafta Ödev Sunumu (VKİ Formu & Semantik Tablo):** [Video Linkini Buraya Yapıştır]
 - **6. Hafta Geliştirme Sunumu (`gecmis.html` & `localStorage`):** [Video Linkini Buraya Yapıştır]
+- **7. Hafta Geliştirme Sunumu (Tam CRUD: Update & Delete):** [Video Linkini Buraya Yapıştır]
 - **Genel Proje Tanıtımı & Kod İncelemesi (Tüm Sayfalar, CSS & JS):** [Video Linkini Buraya Yapıştır]
