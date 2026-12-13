@@ -172,6 +172,22 @@ button:hover {
   color: white;
 }
 
+.islem-btn {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  margin-right: 4px;
+}
+
+.sil-btn {
+  background-color: #B42318;
+  color: white;
+}
+
+.sil-btn:hover {
+  background-color: #7A271A;
+  color: white;
+}
+
 #vki-sonuc,
 #iletisim-sonuc {
   margin-top: 20px;
@@ -241,4 +257,8 @@ body.karanlik header {
 body.karanlik nav a.aktif,
 body.karanlik button {
   color: #14213D;
+}
+
+body.karanlik button.sil-btn {
+  color: white;
 }
