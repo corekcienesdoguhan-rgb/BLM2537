@@ -44,9 +44,3 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 - **Yapılanlar:** `css/stil.css` dosyasına tablet ekranlar için `@media (max-width: 768px)` kırılımı, tablo içi butonların mobilde alt alta kırılmasını önleyen `.islem-hucre` (`white-space: nowrap`) sınıfı, `-webkit-overflow-scrolling: touch` kaydırma iyileştirmesi ve karanlık mod hata kutusu kontrast renkleri eklendi. `js/uygulama.js` içerisinde iletişim formuna standart e-posta **Regex** (`/^[^\s@]+@[^\s@]+\.[^\s@]+$/`), minimum 3 karakter ad soyad ve minimum 10 karakter mesaj kontrolü entegre edildi. Tekrarlayan uyarı/başarı kodları ortak `mesajGoster()` fonksiyonunda toplanarak kod temizliği yapıldı.
 - **Video & Anlatım:** Tablet/mobil kırılım noktaları, Regex test akışı, `mesajGoster()` yardımcı fonksiyonu ve tarayıcı geliştirici araçlarıyla (F12) responsive canlı testi gösterildi.
 
-## 🎥 Proje Tanıtım ve Kod İnceleme Videoları
-- **3. Hafta Ödev Sunumu (VKİ Formu & Semantik Tablo):** 
-- **6. Hafta Geliştirme Sunumu (`gecmis.html` & `localStorage`):** 
-- **7. Hafta Geliştirme Sunumu (Tam CRUD: Update & Delete):** [Video Linkini Buraya Yapıştır]
-- **8. Hafta Geliştirme Sunumu (Responsive, Regex & Kod Temizliği):** [Video Linkini Buraya Yapıştır]
-- **Genel Proje Tanıtımı & Kod İncelemesi (Tüm Sayfalar, CSS & JS):** [Video Linkini Buraya Yapıştır]
