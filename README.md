@@ -6,9 +6,9 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 - `dersler.html` — Vücut Kitle İndeksi (VKİ) hesaplama aracı ve WHO referans tablosu
 - `gecmis.html` — Kullanıcının önceki VKİ ölçümlerini görüntülediği, düzenleyip silebildiği dinamik CRUD paneli
 - `programlar.html` — Yağ yakımı, kas kazanımı ve genel form egzersiz/beslenme planları
-- `iletisim.html` — Doğrulamalı iletişim ve geri bildirim formu
-- `css/stil.css` — CSS değişkenleri (:root), Flexbox yerleşimi, responsive tasarım ve karanlık mod stilleri
-- `js/uygulama.js` — VKİ hesaplama motoru, localStorage CRUD yönetimi (Create, Read, Update, Delete), form doğrulama kontrolleri ve tema değiştirici
+- `iletisim.html` — Regex doğrulamalı iletişim ve geri bildirim formu
+- `css/stil.css` — CSS değişkenleri (:root), Flexbox yerleşimi, tablet/mobil responsive tasarım ve karanlık mod stilleri
+- `js/uygulama.js` — VKİ hesaplama motoru, localStorage CRUD yönetimi (Create, Read, Update, Delete), Regex form doğrulama kontrolleri ve tema değiştirici
 
 ## 📅 Haftalık Geliştirme Günlüğü & Yapılan Çalışmalar
 
@@ -25,7 +25,7 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 - **Video & Anlatım:** Semantik tablo etiketlerinin görevleri ve form erişilebilirlik (label–input eşleşmesi) detayları açıklandı.
 
 ### 4. Hafta — JavaScript Motoru, Form Doğrulama ve Karanlık Mod (`uygulama.js`)
-- **Yapılanlar:** `uygulama.js` içinde VKİ hesaplama algoritması ($\text{kilo}/\text{boy}^2$), `Number()` dönüşümleri ve sınır kontrolleri (50–250 cm, 20–300 kg) kodlandı. Sağ üstteki tema düğmesi ile `body.karanlik` sınıfını açıp kapatan gece/gündüz modu eklendi.
+- **Yapılanlar:** `uygulama.js` içinde VKİ hesaplama algoritması (kilo/boy²), `Number()` dönüşümleri ve sınır kontrolleri (50–250 cm, 20–300 kg) kodlandı. Sağ üstteki tema düğmesi ile `body.karanlik` sınıfını açıp kapatan gece/gündüz modu eklendi.
 - **Video & Anlatım:** `preventDefault()` mantığı, hata yakalama akışı ve CSS değişkenleriyle karanlık mod geçişi canlı olarak gösterildi.
 
 ### 5. Hafta — Programlar, İletişim Sayfaları ve Proje Bütünleştirme
@@ -40,8 +40,13 @@ Bu depo, Ankara Üniversitesi Bilgisayar Mühendisliği BLM2537 Ağ Tabanlı Pro
 - **Yapılanlar:** `gecmis.html` tablosuna **İşlemler** sütunu eklenerek her kayıt satırına **Düzenle** ve **Sil** butonları bağlandı. `uygulama.js` içerisinde `filter()` metodu ve `confirm()` onayı ile çalışan `kayitSil(id)` (Delete) fonksiyonu; `find()` metodu, `prompt()` girdileri ve yeniden VKİ hesaplama mantığıyla çalışan `kayitGuncelle(id)` (Update) fonksiyonu kodlanarak tam kapsamlı CRUD işlevselliği tamamlandı.
 - **Video & Anlatım:** Silme ve güncelleme fonksiyonlarının `id` üzerinden veri eşleştirme mantığı, girdi doğrulama kontrolleri ve canlı CRUD testleri gösterildi.
 
+### 8. Hafta — Responsive İyileştirmeler, Regex Doğrulama ve Kod Temizliği
+- **Yapılanlar:** `css/stil.css` dosyasına tablet ekranlar için `@media (max-width: 768px)` kırılımı, tablo içi butonların mobilde alt alta kırılmasını önleyen `.islem-hucre` (`white-space: nowrap`) sınıfı, `-webkit-overflow-scrolling: touch` kaydırma iyileştirmesi ve karanlık mod hata kutusu kontrast renkleri eklendi. `js/uygulama.js` içerisinde iletişim formuna standart e-posta **Regex** (`/^[^\s@]+@[^\s@]+\.[^\s@]+$/`), minimum 3 karakter ad soyad ve minimum 10 karakter mesaj kontrolü entegre edildi. Tekrarlayan uyarı/başarı kodları ortak `mesajGoster()` fonksiyonunda toplanarak kod temizliği yapıldı.
+- **Video & Anlatım:** Tablet/mobil kırılım noktaları, Regex test akışı, `mesajGoster()` yardımcı fonksiyonu ve tarayıcı geliştirici araçlarıyla (F12) responsive canlı testi gösterildi.
+
 ## 🎥 Proje Tanıtım ve Kod İnceleme Videoları
-- **3. Hafta Ödev Sunumu (VKİ Formu & Semantik Tablo):** [Video Linkini Buraya Yapıştır]
-- **6. Hafta Geliştirme Sunumu (`gecmis.html` & `localStorage`):** [Video Linkini Buraya Yapıştır]
+- **3. Hafta Ödev Sunumu (VKİ Formu & Semantik Tablo):** 
+- **6. Hafta Geliştirme Sunumu (`gecmis.html` & `localStorage`):** 
 - **7. Hafta Geliştirme Sunumu (Tam CRUD: Update & Delete):** [Video Linkini Buraya Yapıştır]
+- **8. Hafta Geliştirme Sunumu (Responsive, Regex & Kod Temizliği):** [Video Linkini Buraya Yapıştır]
 - **Genel Proje Tanıtımı & Kod İncelemesi (Tüm Sayfalar, CSS & JS):** [Video Linkini Buraya Yapıştır]
