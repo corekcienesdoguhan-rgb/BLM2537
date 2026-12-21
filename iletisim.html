@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Spor ve Sağlık Dünyası</title>
+  <link rel="stylesheet" href="css/stil.css">
+  <script src="js/uygulama.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <img src="img/spor2.jpg" alt="No Pain No Gain" width="400">
+    <h1>Spor ve Sağlık Dünyası</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="dersler.html">VKİ Hesaplama</a></li>
+        <li><a href="gecmis.html">Geçmiş Kayıtlar</a></li>
+        <li><a href="programlar.html">Programlar</a></li>
+        <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+      </ul>
+    </nav>
+    <button id="tema">Karanlık</button>
+  </header>
+
+  <main>
+    <section id="iletisim-bolumu">
+      <h2>Bize Ulaşın</h2>
+      <p>Program önerileri, sorularınız veya geri bildirimleriniz için formu doldurabilirsiniz.</p>
+
+      <form id="iletisimForm" action="#" method="get">
+        <p>
+          <label for="adSoyad">Adınız Soyadınız:</label><br>
+          <input type="text" id="adSoyad" name="adSoyad" placeholder="Örn: Ahmet Yılmaz" required>
+        </p>
+
+        <p>
+          <label for="eposta">E-posta Adresiniz:</label><br>
+          <input type="email" id="eposta" name="eposta" placeholder="Örn: ornek@mail.com" required>
+        </p>
+
+        <p>
+          <label for="konu">Konu:</label><br>
+          <select id="konu" name="konu">
+            <option value="program">Program Önerisi</option>
+            <option value="vki">VKİ Hesaplama Sorusu</option>
+            <option value="diger">Diğer</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="mesaj">Mesajınız:</label><br>
+          <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajınızı buraya yazın..." required></textarea>
+        </p>
+
+        <button type="submit">Gönder</button>
+      </form>
+
+      <div id="iletisim-sonuc" class="gizli">
+        <p id="iletisim-mesaj"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Spor ve Sağlık &middot; BLM2537</p>
+  </footer>
+
+</body>
+</html>
